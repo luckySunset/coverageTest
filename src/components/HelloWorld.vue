@@ -4,6 +4,11 @@ const features = [
   { title: 'Vite 4.3.9', desc: '秒级冷启动、即时热更新与开箱即用的构建' },
   { title: '@vitejs/plugin-vue', desc: '为 Vite 提供单文件组件（SFC）编译支持' },
 ]
+
+const myClick = function(){
+  let a= 1;
+  console.log(a)
+}
 </script>
 
 <template>
@@ -15,6 +20,7 @@ const features = [
         <span>{{ item.desc }}</span>
       </li>
     </ul>
+    <button @click="myClick"></button>
   </section>
 </template>
 
